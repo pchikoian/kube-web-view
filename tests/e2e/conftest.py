@@ -7,7 +7,7 @@ from typing import Generator
 
 import yaml
 from pytest import fixture
-from requests_html import HTMLSession
+from .html_session import HTMLSession
 
 kind_cluster_name = "kube-web-view-e2e"
 

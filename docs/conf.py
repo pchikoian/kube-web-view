@@ -16,7 +16,7 @@
 project = "Kubernetes Web View"
 copyright = "2019, Henning Jacobs"
 author = "Henning Jacobs"
-version = "24.2.0"
+version = "24.2.1"
 
 
 # -- General configuration ---------------------------------------------------
